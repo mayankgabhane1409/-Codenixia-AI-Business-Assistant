@@ -1,0 +1,17 @@
+flowchart TD
+    User[User] --> App[Streamlit Application]
+<!---->
+    App --> Chat[AI Chatbot]
+    Chat --> Gemini[Gemini API]
+    Gemini --> Chat
+    Chat --> Logs[Activity Logs - SQLite]
+<!---->
+    App --> Form[Lead Capture Form]
+    Form --> Database[SQLite Database]
+    Form --> Email[SMTP Email Notification]
+    Form --> Logs
+<!---->
+    Admin[Admin] --> Dashboard[Password-Protected Dashboard]
+    Dashboard --> Database
+    Dashboard --> Logs
+    Dashboard --> CSV[CSV Export]
