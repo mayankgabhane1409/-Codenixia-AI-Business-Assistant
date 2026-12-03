@@ -36,7 +36,7 @@ def generate_answer(prompt: str, business_context: str = "") -> str:
         full_input = f"Business Context:\n{business_context.strip()}\n\nUser Request:\n{full_input}"
 
     response = client.models.generate_content(
-        model="gemini-2.5-flash",
+        model="gemini-3.5-flash-lite",
         contents=full_input,
         config={
             "system_instruction": system_instruction,
